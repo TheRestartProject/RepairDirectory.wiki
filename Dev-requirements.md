@@ -12,5 +12,5 @@ When working on this locally:
   - `APP_KEY`
   - `SESSION_DOMAIN` and `SESSION_COOKIE`
 - ensure the user you want to log in as has a `repairdir_role` of 1, 2, or 3
-- log in to http://restarters.test:8000 - then you should be automatically authed when you visit http://map.restarters.test:8080
+- log in to http://restarters.test:8000 - then you should be automatically authed when you visit http://map.restarters.test:8080/admin
 
