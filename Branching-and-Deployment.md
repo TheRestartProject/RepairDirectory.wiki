@@ -16,8 +16,8 @@ If you have write access to the repo.
 
 - Developer creates a branch off of the `develop` branch.
 - Naming
-  - begins with the name of the story in Jira, e.g RP-1234, following by an underscore, following by short text reasonably indicative of which issue it relates to, in plain English.  
-  - e.g. `RP-1346_safari-timepicker`
+  - begins with the name of the story in Jira, e.g REP-1234, following by an underscore, following by short text reasonably indicative of which issue it relates to, in plain English.  
+  - e.g. `REP-1346_safari-timepicker`
 - Can push the branch to restarters.dev, and check out to that branch for someone to feature test
 - Regularly (e.g. daily) merge develop in to the feature branch
 - Once first round of dev is complete, a pull request is created against `develop` from the feature branch
