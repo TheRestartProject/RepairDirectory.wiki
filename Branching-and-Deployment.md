@@ -115,14 +115,3 @@ git merge master
   - ideally we remove `production`, but only after we have entirely removed built assets from the source tree
 
 - `production` branch is pushed to live environment via a git push to the `live` remote.  See Server & Deployment details for more info.
-
-
-# TODO
-
-- [X] IN PROGRESS: rename `dev2` to `develop`
-- [ ] Review if we want to do rebasing
-  - "Utilizing git rebase during the review and merge stages of a feature branch will create enforce a cohesive Git history of feature merges." (https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
-  - "But, if you’re partial to a linear history, it’s possible to rebase the feature onto the tip of master before executing the merge, resulting in a fast-forward merge." (https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
-- [X] DONE: introduce the `release` branch into the process
-- [X] DONE: git flow doesn't say anything about how to manage QA of multiple feature branches at once
-  - We can push to different branches on dev, accessible by different ports.
