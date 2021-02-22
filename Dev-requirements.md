@@ -2,6 +2,8 @@
 
 Authentication into the Repair Directory Admin section currently works via authing in to Restarters.net, first.
 
+They share the same sessions table in the database, and make use of the same session cookie.
+
 When working on this locally:
 
 - make sure the cookie name and app key are the same in both the applications, via the following settings in .env for both apps:
