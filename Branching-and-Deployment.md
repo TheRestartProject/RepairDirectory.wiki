@@ -94,19 +94,18 @@ git push live production
 
 ```
 cd /srv/users/serverpilot/apps/repairdirectory/
-php artisan migrate # type 'yes' when prompted
+php artisan doctrine:migrations:migrate # type 'yes' when prompted
 ```
 - translations
 
-Import newly added translations to the translation manager:
-
-```
-php artisan translations:import
-```
+There is no internationalisation of the Repair Directory Admin, so there's nothing to do.
 
 ### Smoke test
 
-Check top level sections look OK. (i.e. click through Fixometer, Events, Groups sections), and anything relevant to the specific release that might need an extra look at.
+Check that:
+* The map loads for http://map.restarters.net/ and http://map.restarters.net/?region=Wales
+* Check you can do a location/category search
+* Check you can log in to the admin section
 
 ## Tidying up
 
