@@ -73,6 +73,9 @@ git push origin master
 ```
 git checkout production
 git merge master
+cp fixometer/config/config.dist.php fixometer/config/config.php
+composer install --no-dev
+npm install
 npm run prod
 git add public resources 
 # Note: next step may fail with 'nothing to commit, working tree clean' if npm run prod didn't produce any changes
