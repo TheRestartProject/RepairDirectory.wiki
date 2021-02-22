@@ -70,6 +70,10 @@ git push origin master
 
 ### From local machine
 
+This assumes you've already done something like:
+
+`git remote add live ssh://restarters/var/repo/repairdirectory.git`
+
 ```
 git checkout production
 git merge master
@@ -89,7 +93,7 @@ git push live production
 - run migrations
 
 ```
-cd /srv/users/serverpilot/apps/restarters/
+cd /srv/users/serverpilot/apps/repairdirectory/
 php artisan migrate # type 'yes' when prompted
 ```
 - translations
