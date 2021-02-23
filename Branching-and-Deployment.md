@@ -108,7 +108,7 @@ On /admin:
 
 - check you can search for and view a business
 
-Also run through the front-end smoke tests [here](https://github.com/TheRestartProject/repair-directory-nuxt/wiki/Branching-and-Deployment).
+Also run through the front-end smoke tests [here](https://github.com/TheRestartProject/repair-directory-nuxt/wiki/Branching-and-Deployment#smoke-tests).
 
 ## Tidying up
 
