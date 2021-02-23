@@ -100,17 +100,15 @@ php artisan doctrine:migrations:migrate # type 'yes' when prompted
 
 There is no internationalisation of the Repair Directory Admin, so there's nothing to do.
 
-### Smoke test
+### Smoke tests
 
-Check that these pages load:
-* http://map.restarters.net/ 
-* http://map.restarters.net/?region=Wales
-* https://therestartproject.org/repairdirectory/
-* https://www.nlwa.gov.uk/reducereuserecycle/reduceandreuse/repair-directory-and-services
+For a user who has Repair Directory permissions, check that logging in to Restarters.net and then navigating to https://map.restarters.net/admin logs you in.
 
-On map.restarters.net:
-* Check you can do a location/category search
-* Check you can log in to the admin section
+On /admin:
+
+- check you can search for and view a business
+
+Also run through the front-end smoke tests [here](https://github.com/TheRestartProject/repair-directory-nuxt/wiki/Branching-and-Deployment).
 
 ## Tidying up
 
