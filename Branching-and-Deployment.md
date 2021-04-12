@@ -1,6 +1,4 @@
-This repository is for the Repair Directory server and admin section.  There is a separate repository [here](https://github.com/TheRestartProject/repair-directory-nuxt) for the public facing client.  These are typically deployed in parallel.
-
-We are currently using a [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) that is almost but not quite [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). We will most likely move to Git Flow proper, for consistency, and we want to make better use of releases and git-flow covers this.
+We are using a simplified branching structure (not Git Flow) because development typically only involves 1-2 people.
 
 `master` is always kept in a state that is ready for merging to production and pushing live.
 
@@ -40,29 +38,11 @@ We use hotfix branches off of master for this.
 
 The code on the live server is deployed by pushing to a "live" repo which lives on the live server under /var/repo/repairdirectory.git.  You'll need to have set that up as a remote if you're doing this for the first time.
 
-## Preparing the release
-- changes completed and signed off in `develop` go into a release branch for the sprint
-  - named `release/X.X.X`
-  - this is created just before the end of the sprint, e.g. end of Monday before sprint finishes
-  - only bug fixes and things related to release management done on this branch
-
 ```
 git checkout develop
 git pull
-git checkout -b release/X.X.X
-git push --set-upstream origin release/X.X.X
-```
-
-- when `release/X.X.X` branch is ready, merge it in to `master`
-    - tag it with with the version number
-    - then delete the `release/X.X.X` branch
-    - master merged in to develop (to pick up any changes that were made only on the release branch)
-
-```
 git checkout master
-git merge release/X.X.X
-git tag -a vX.X.X -m "Tagging vX.X.X"
-git push origin vX.X.X
+git merge develop
 git push origin master
 ```
 
@@ -76,6 +56,7 @@ This assumes you've already done something like:
 
 ```
 git checkout production
+git pull
 git merge master
 cp fixometer/config/config.dist.php fixometer/config/config.php
 composer install --no-dev
