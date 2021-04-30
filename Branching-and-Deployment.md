@@ -71,6 +71,14 @@ git push live production
 
 ### On server
 
+
+- Update packages:
+
+```
+cd /srv/users/serverpilot/apps/repairdirectory/
+php7.4-sp composer.phar install --no-dev
+```
+
 - run migrations
 
 ```
