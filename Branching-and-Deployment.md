@@ -83,7 +83,7 @@ php7.4-sp composer.phar install --no-dev
 
 ```
 cd /srv/users/serverpilot/apps/repairdirectory/
-php artisan doctrine:migrations:migrate # type 'yes' when prompted
+php7.4-sp artisan doctrine:migrations:migrate # type 'yes' when prompted
 ```
 - translations
 
