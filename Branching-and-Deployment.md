@@ -42,6 +42,7 @@ The code on the live server is deployed by pushing to a "live" repo which lives 
 git checkout develop
 git pull
 git checkout master
+git pull
 git merge develop
 git push origin master
 ```
