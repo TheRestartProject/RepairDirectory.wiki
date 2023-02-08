@@ -8,7 +8,7 @@ When working on this locally:
 
 - make sure the cookie name and app key are the same in both the applications, via the following settings in .env for both apps:
   - `APP_KEY`
-  - `SESSION_DOMAIN` and `SESSION_COOKIE`
+  - `SESSION_DOMAIN` (no leading .) and `SESSION_COOKIE`
 - ensure the user you want to log in as has a `repairdir_role` of 1, 2, or 3
 - spin up local Restarters.net
   - `php artisan serve --port 8000`
